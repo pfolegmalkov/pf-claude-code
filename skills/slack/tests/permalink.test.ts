@@ -3,8 +3,8 @@ import { slackPermalink } from "../src/client";
 
 describe("slackPermalink", () => {
   test("converts channel + ts to permalink URL", () => {
-    expect(slackPermalink("C0AGF6M0HUL", "1771170150.277659")).toBe(
-      "https://propertyfinder.slack.com/archives/C0AGF6M0HUL/p1771170150277659"
+    expect(slackPermalink("C0EXAMPLE01", "1771170150.277659")).toBe(
+      "https://propertyfinder.slack.com/archives/C0EXAMPLE01/p1771170150277659"
     );
   });
 

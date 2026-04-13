@@ -58,11 +58,6 @@ export async function readChannel(channel: string, limit = 20) {
   return (data.messages as any[]) || [];
 }
 
-export async function getRecentMessages(channel: string, limit = 50): Promise<any[]> {
-  const data = await slackFetch("conversations.history", { channel, limit: String(limit) });
-  return (data.messages as any[]) || [];
-}
-
 export async function readChannelHistory(channel: string, oldestTs: string, latestTs?: string, limit = 200): Promise<any[]> {
   const allMessages: any[] = [];
   let cursor: string | undefined;
